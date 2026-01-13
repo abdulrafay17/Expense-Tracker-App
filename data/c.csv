@@ -1,0 +1,286 @@
+date,category,description,amount,payment_mode
+2024-06-25,Food,Sushi,3527,Online
+2024-01-02,Health,Optics,2698,Card
+2024-10-31,Food,Biryani,3311,Online
+2024-09-22,Bills,Gas,3020,Cash
+2025-07-15,Food,Sandwich,3458,Bank Transfer
+2024-07-18,Travel,Insurance,1803,Card
+2024-07-10,Shopping,Shoes,969,Online
+2024-02-11,Entertainment,Subscription,346,Crypto
+2024-05-26,Entertainment,Music Album,907,Crypto
+2025-02-16,Groceries,Snacks,4283,Crypto
+2025-08-18,Transport,Auto,698,Online
+2024-04-16,Miscellaneous,Repair,4062,Bank Transfer
+2024-11-05,Transport,Fuel,2545,Cash
+2025-11-28,Travel,Insurance,4023,Crypto
+2025-11-30,Food,Sandwich,1801,Online
+2024-11-09,Bills,Credit Card,3031,Online
+2025-10-14,Entertainment,Amusement Park,387,Online
+2024-04-12,Miscellaneous,Fee,1866,Bank Transfer
+2024-04-06,Shopping,Cosmetics,1580,Card
+2024-08-13,Miscellaneous,Other,1855,Bank Transfer
+2024-10-21,Entertainment,Subscription,3113,Online
+2025-03-06,Education,Books,1506,Cash
+2024-10-27,Shopping,Shoes,301,Crypto
+2024-07-08,Travel,Visa,2650,Cash
+2024-12-14,Bills,Credit Card,3497,Crypto
+2025-03-09,Entertainment,Theater,2847,Crypto
+2025-05-10,Education,Workshop,1137,Card
+2025-05-21,Travel,Train,4329,Online
+2025-03-05,Food,Biryani,3699,Online
+2024-09-09,Entertainment,Concert,4034,Online
+2025-01-18,Education,Library,4835,Card
+2025-09-17,Groceries,Spices,491,Crypto
+2024-10-04,Entertainment,Movie,1778,Card
+2024-04-08,Entertainment,Game,4627,Card
+2025-05-31,Groceries,Milk,4968,Crypto
+2025-02-17,Food,Ice Cream,4584,Cash
+2025-11-15,Bills,Insurance,4546,Online
+2024-06-09,Miscellaneous,Event,4501,Cash
+2025-03-12,Bills,Credit Card,810,Cash
+2024-11-04,Miscellaneous,Service,3123,Bank Transfer
+2025-10-07,Health,Dental,1830,Bank Transfer
+2025-11-12,Entertainment,Game,719,Cash
+2025-07-22,Entertainment,Movie,651,Cash
+2024-03-31,Food,Burger,1261,Crypto
+2025-12-02,Education,Software,4165,Bank Transfer
+2025-03-26,Education,Seminar,4627,Bank Transfer
+2025-08-12,Travel,Flight,2073,Crypto
+2024-08-07,Travel,Food,2818,Cash
+2024-07-20,Transport,Bike Rental,1304,Crypto
+2024-03-10,Food,Sandwich,995,Bank Transfer
+2025-06-22,Education,Tuition,2805,Bank Transfer
+2025-05-15,Education,Tuition,1433,Cash
+2025-05-02,Groceries,Eggs,3064,Cash
+2024-07-21,Bills,Rent,2205,Online
+2024-05-05,Food,Sushi,3378,Online
+2024-10-26,Miscellaneous,Purchase,4754,Cash
+2024-03-02,Food,Burger,515,Bank Transfer
+2024-03-17,Miscellaneous,Repair,3547,Bank Transfer
+2025-08-19,Food,Tea,2941,Crypto
+2024-08-16,Transport,Train,2760,Cash
+2024-02-03,Miscellaneous,Other,559,Cash
+2024-03-26,Bills,Water,873,Card
+2024-02-04,Food,Coffee,1988,Cash
+2025-11-11,Transport,Uber,2957,Online
+2024-12-30,Food,Pasta,2426,Crypto
+2024-03-06,Health,Supplements,283,Crypto
+2025-07-25,Education,Software,685,Bank Transfer
+2024-04-14,Miscellaneous,Donation,1619,Online
+2024-08-30,Groceries,Bread,3436,Online
+2024-06-15,Shopping,Clothes,169,Crypto
+2024-03-28,Entertainment,Amusement Park,4867,Online
+2024-12-20,Food,Burger,687,Card
+2025-12-26,Education,Tuition,4529,Card
+2024-09-05,Transport,Auto,1816,Crypto
+2024-03-27,Travel,Car Rental,1201,Online
+2024-03-12,Miscellaneous,Other,3558,Bank Transfer
+2024-01-17,Shopping,Accessories,3576,Crypto
+2025-10-20,Entertainment,Video Game,2297,Bank Transfer
+2024-05-14,Education,Books,3212,Crypto
+2024-07-10,Bills,Maintenance,1454,Cash
+2025-09-01,Education,Stationery,1718,Cash
+2024-08-20,Transport,Train,3497,Card
+2025-05-10,Health,Gym,1952,Online
+2025-08-18,Travel,Food,1858,Cash
+2024-04-22,Miscellaneous,Other,4782,Bank Transfer
+2025-05-17,Food,Burger,292,Online
+2025-01-27,Travel,Train,1107,Card
+2024-08-21,Travel,Insurance,1269,Crypto
+2024-09-28,Food,Coffee,173,Bank Transfer
+2025-10-13,Groceries,Rice,3295,Card
+2024-07-15,Miscellaneous,Donation,828,Cash
+2024-08-12,Education,Workshop,202,Bank Transfer
+2024-07-08,Entertainment,Subscription,495,Cash
+2024-01-28,Food,Burger,169,Online
+2025-03-08,Bills,Internet,2723,Crypto
+2024-04-30,Health,Supplements,1760,Card
+2025-11-17,Health,Checkup,2278,Crypto
+2025-05-18,Shopping,Books,2708,Online
+2024-03-27,Shopping,Books,1058,Cash
+2025-01-29,Bills,Maintenance,2988,Bank Transfer
+2025-05-15,Miscellaneous,Service,1838,Card
+2025-07-06,Groceries,Milk,962,Online
+2025-12-08,Travel,Insurance,3368,Card
+2025-11-14,Health,Therapy,3881,Cash
+2024-07-19,Education,Seminar,4525,Online
+2025-09-27,Travel,Car Rental,4204,Cash
+2025-10-22,Transport,Uber,783,Cash
+2024-08-07,Miscellaneous,Penalty,3650,Card
+2024-03-20,Travel,Tour Package,2169,Bank Transfer
+2025-12-24,Groceries,Fruits,3434,Card
+2024-11-21,Bills,Insurance,963,Cash
+2025-03-09,Health,Hospital,4232,Online
+2024-10-21,Transport,Taxi,1363,Crypto
+2024-06-19,Miscellaneous,Gift,886,Cash
+2024-10-28,Health,Yoga,2780,Bank Transfer
+2024-06-20,Transport,Taxi,2532,Cash
+2024-04-20,Entertainment,Music Album,554,Online
+2024-10-16,Entertainment,Game,369,Online
+2024-03-13,Miscellaneous,Repair,4628,Bank Transfer
+2024-06-30,Entertainment,Amusement Park,3580,Cash
+2024-10-30,Entertainment,Concert,2630,Cash
+2024-08-05,Groceries,Rice,4813,Crypto
+2025-07-08,Food,Pizza,4994,Crypto
+2024-04-11,Transport,Flight,3578,Online
+2025-05-21,Health,Checkup,2169,Bank Transfer
+2025-06-22,Travel,Sightseeing,4481,Bank Transfer
+2024-10-25,Groceries,Milk,1566,Online
+2025-05-18,Health,Gym,4032,Crypto
+2024-11-24,Groceries,Bread,3265,Bank Transfer
+2025-02-01,Travel,Tour Package,4787,Crypto
+2025-03-27,Health,Checkup,3877,Cash
+2025-01-16,Health,Supplements,2535,Crypto
+2025-12-29,Miscellaneous,Fee,1145,Crypto
+2024-10-30,Miscellaneous,Donation,2418,Crypto
+2025-04-13,Transport,Metro,1371,Card
+2024-07-24,Miscellaneous,Purchase,1475,Cash
+2025-08-16,Travel,Car Rental,2282,Bank Transfer
+2025-03-25,Miscellaneous,Penalty,2066,Bank Transfer
+2024-09-21,Miscellaneous,Fee,2545,Online
+2025-10-27,Entertainment,Theater,3519,Online
+2025-08-01,Health,Gym,4588,Online
+2025-09-10,Shopping,Shoes,3055,Online
+2024-03-01,Food,Ice Cream,936,Crypto
+2024-08-17,Entertainment,Amusement Park,3440,Crypto
+2025-04-05,Health,Medicine,432,Card
+2025-10-18,Transport,Uber,3635,Online
+2024-01-27,Education,Tuition,1120,Online
+2025-09-18,Miscellaneous,Other,4321,Cash
+2024-01-22,Health,Optics,425,Online
+2025-07-29,Travel,Sightseeing,2974,Bank Transfer
+2025-11-29,Shopping,Electronics,4575,Bank Transfer
+2025-01-27,Education,Software,2793,Cash
+2025-10-22,Education,Tuition,3251,Cash
+2024-09-03,Bills,Rent,917,Crypto
+2025-04-07,Groceries,Beverages,3960,Crypto
+2024-06-15,Miscellaneous,Gift,4442,Crypto
+2025-07-12,Shopping,Electronics,4131,Cash
+2025-09-07,Travel,Tour Package,2876,Crypto
+2024-09-24,Entertainment,Sports Event,3817,Online
+2025-05-14,Transport,Metro,1936,Card
+2025-09-18,Education,Exam Fee,4353,Cash
+2024-03-11,Entertainment,Video Game,4136,Card
+2024-07-21,Entertainment,Movie,1839,Online
+2025-04-06,Transport,Bike Rental,3679,Online
+2024-02-28,Bills,Rent,4274,Card
+2025-02-07,Entertainment,Game,2431,Cash
+2025-04-27,Entertainment,Theater,2962,Bank Transfer
+2025-09-13,Food,Salad,1949,Card
+2025-11-18,Bills,Loan EMI,4683,Card
+2024-10-12,Education,Exam Fee,2234,Crypto
+2024-01-15,Food,Sandwich,170,Cash
+2024-11-09,Shopping,Electronics,1084,Crypto
+2025-04-15,Shopping,Cosmetics,4382,Online
+2025-05-21,Entertainment,Movie,3636,Cash
+2024-07-06,Health,Optics,4394,Bank Transfer
+2025-03-26,Health,Doctor Visit,4675,Cash
+2025-08-01,Health,Medicine,3009,Card
+2025-05-11,Health,Optics,3046,Online
+2025-11-16,Entertainment,Music Album,3449,Bank Transfer
+2024-04-17,Bills,Maintenance,4947,Card
+2024-07-22,Education,Online Course,4204,Card
+2025-11-15,Shopping,Groceries,299,Online
+2024-01-02,Food,Sandwich,2190,Bank Transfer
+2024-06-04,Entertainment,Sports Event,1483,Crypto
+2024-11-09,Shopping,Electronics,223,Cash
+2024-10-17,Groceries,Vegetables,1714,Cash
+2024-09-06,Education,Tuition,1256,Card
+2025-05-29,Health,Gym,827,Cash
+2024-08-29,Education,Course Fee,4275,Online
+2024-08-17,Bills,Gas,2761,Cash
+2025-07-04,Groceries,Rice,1754,Crypto
+2025-07-30,Bills,Loan EMI,297,Crypto
+2024-06-16,Education,Tuition,1684,Bank Transfer
+2024-07-16,Groceries,Rice,4756,Crypto
+2024-09-01,Entertainment,Subscription,4307,Card
+2024-06-13,Food,Sushi,3562,Crypto
+2025-04-13,Entertainment,Amusement Park,1087,Crypto
+2025-09-25,Food,Pizza,3377,Cash
+2024-10-28,Groceries,Oil,3050,Card
+2024-05-21,Transport,Metro,2420,Online
+2024-02-07,Bills,Water,797,Card
+2025-11-04,Travel,Car Rental,3619,Card
+2024-12-08,Health,Gym,1485,Card
+2024-12-27,Bills,Insurance,4001,Online
+2024-10-29,Education,Exam Fee,1323,Card
+2025-02-08,Health,Yoga,189,Crypto
+2025-08-17,Education,Seminar,2746,Crypto
+2024-08-02,Travel,Flight,4393,Crypto
+2025-01-07,Education,Online Course,1781,Card
+2024-04-27,Groceries,Spices,4217,Card
+2024-01-25,Transport,Train,1286,Card
+2024-01-14,Shopping,Toys,1391,Crypto
+2025-07-17,Transport,Metro,1765,Online
+2024-05-01,Transport,Metro,3630,Crypto
+2025-02-26,Education,Books,2845,Card
+2024-03-12,Miscellaneous,Subscription,1884,Bank Transfer
+2025-08-09,Health,Optics,3566,Cash
+2025-08-10,Groceries,Beverages,4624,Card
+2025-07-17,Education,Exam Fee,4266,Online
+2025-10-17,Miscellaneous,Fee,4279,Cash
+2025-11-15,Travel,Bus,1068,Crypto
+2025-12-27,Food,Biryani,3868,Online
+2024-05-28,Food,Pizza,1865,Online
+2025-10-02,Bills,Loan EMI,2600,Bank Transfer
+2025-02-16,Food,Pizza,1390,Crypto
+2025-12-16,Travel,Insurance,4812,Cash
+2024-01-27,Miscellaneous,Gift,3623,Online
+2024-10-22,Health,Medicine,1977,Crypto
+2024-03-10,Food,Sushi,621,Card
+2025-09-03,Education,Books,4949,Card
+2025-02-28,Shopping,Books,823,Bank Transfer
+2024-08-17,Health,Hospital,2695,Bank Transfer
+2025-08-06,Health,Therapy,1183,Crypto
+2025-01-01,Health,Dental,310,Crypto
+2025-09-05,Food,Sushi,3330,Crypto
+2025-06-22,Education,Stationery,3369,Crypto
+2024-06-12,Travel,Bus,308,Cash
+2025-07-11,Miscellaneous,Subscription,2110,Crypto
+2024-06-10,Health,Medicine,1771,Cash
+2024-12-21,Health,Checkup,1859,Cash
+2024-10-24,Health,Doctor Visit,4287,Card
+2024-01-23,Travel,Insurance,2991,Crypto
+2024-09-16,Groceries,Oil,4927,Cash
+2024-07-23,Transport,Ola,4709,Cash
+2024-02-13,Shopping,Toys,4978,Bank Transfer
+2024-01-11,Groceries,Eggs,1679,Card
+2025-07-08,Shopping,Books,496,Crypto
+2025-06-05,Food,Tea,3887,Crypto
+2025-09-05,Health,Dental,651,Cash
+2024-07-09,Food,Tea,1061,Cash
+2024-11-24,Miscellaneous,Fee,783,Crypto
+2025-08-08,Food,Biryani,2499,Online
+2025-11-13,Groceries,Milk,354,Cash
+2025-11-20,Entertainment,Theater,3750,Cash
+2025-09-05,Entertainment,Party,182,Bank Transfer
+2024-08-12,Groceries,Bread,4626,Bank Transfer
+2024-09-29,Travel,Insurance,1833,Cash
+2025-10-17,Bills,Credit Card,4008,Crypto
+2025-05-18,Travel,Food,3535,Cash
+2024-09-06,Entertainment,Amusement Park,1264,Online
+2024-06-09,Groceries,Spices,4639,Bank Transfer
+2024-11-10,Food,Coffee,1224,Crypto
+2025-12-11,Shopping,Shoes,1708,Online
+2024-05-22,Health,Supplements,4680,Crypto
+2025-12-27,Groceries,Oil,3203,Bank Transfer
+2025-06-13,Transport,Uber,1917,Cash
+2024-03-14,Transport,Fuel,2868,Cash
+2025-10-26,Entertainment,Game,3293,Card
+2025-01-10,Bills,Credit Card,1079,Online
+2024-09-25,Transport,Metro,666,Online
+2024-08-06,Health,Checkup,730,Cash
+2024-10-25,Miscellaneous,Penalty,4515,Online
+2024-09-10,Transport,Taxi,3254,Bank Transfer
+2025-07-27,Shopping,Clothes,4577,Cash
+2025-03-21,Groceries,Snacks,301,Online
+2025-01-16,Groceries,Beverages,1786,Card
+2025-03-13,Entertainment,Music Album,1575,Cash
+2024-04-14,Education,Seminar,3779,Cash
+2025-04-13,Transport,Fuel,137,Bank Transfer
+2024-04-01,Bills,Water,1203,Crypto
+2025-03-04,Bills,Loan EMI,851,Card
+2025-05-27,Shopping,Furniture,2648,Cash
+2024-07-10,Miscellaneous,Penalty,4976,Card
+2025-10-30,Transport,Train,525,Card
+2025-09-29,Transport,Auto,2781,Card
