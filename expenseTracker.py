@@ -6,8 +6,11 @@ import numpy as np
 st.title("💸 Personal Expense Tracker")
 
 # Load CSV data
-file = pd.read_csv('data/c.csv')
-df = file
+@st.cache_data
+def load_data(path):
+    return pd.read_csv(path)
+
+df = load_data('data/c.csv')
 
 # Get unique payment methods and categories
 payment_Method = df['payment_mode'].unique()
